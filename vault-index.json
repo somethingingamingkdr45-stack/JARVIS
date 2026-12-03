@@ -1,0 +1,18 @@
+﻿{
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "tracks": {
+    "stateboard": {
+      "Class 12": { "textbooks": [], "materials": [], "pyqs": [] },
+      "Class 11": { "textbooks": [], "materials": [], "pyqs": [] },
+      "Class 10": { "textbooks": [], "materials": [], "pyqs": [] }
+    },
+    "cbse": {
+      "Class 12": { "textbooks": [], "materials": [], "pyqs": [] },
+      "Class 10": { "textbooks": [], "materials": [], "pyqs": [] }
+    },
+    "college": {
+      "General": { "textbooks": [], "materials": [], "pyqs": [] }
+    }
+  }
+}
